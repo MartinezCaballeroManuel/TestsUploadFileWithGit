@@ -1,0 +1,24 @@
+# Dependencias (NUNCA se suben)
+node_modules/
+
+# Archivos de compilación
+dist/
+artifacts/
+
+# Variables de entorno (Contienen contraseñas/secretos)
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de Sistema
+.DS_Store
+Thumbs.db
+
+# --- SI QUIERES IGNORAR UNA SUB-CARPETA ESPECÍFICA ---
+# Ejemplo: Ignorar el contenido de una carpeta llamada "temp" 
+# pero mantener la carpeta creada en el repo:
+subCarpeta/
